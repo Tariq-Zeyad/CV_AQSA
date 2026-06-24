@@ -25,6 +25,7 @@ The goal of this project is to practice front-end development skills and build a
 
 ## 📱 Responsive Design
 The website is fully responsive and works on all devices (desktop, tablet, and mobile).
+## github Demo : https://tariq-zeyad.github.io/CV_AQSA/
 
 ## 👨‍💻 Developer
 **Tariq Zeyad**
